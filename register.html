@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Регистрация — Финансовый обозреватель</title>
+  <link rel="stylesheet" href="project/assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">Финансовый обозреватель</a>
+  </header>
+
+  <main class="container form-page">
+    <h2>Регистрация</h2>
+    <form id="registerForm">
+      <label>Имя
+        <input type="text" id="regName" required>
+      </label>
+      <label>Электронная почта
+        <input type="email" id="regEmail" required>
+      </label>
+      <label>Пароль (мин. 6 символов)
+        <input type="password" id="regPassword" required minlength="6">
+      </label>
+      <div class="form-actions">
+        <button type="submit" class="btn">Зарегистрироваться</button>
+        <a class="btn btn-ghost" href="login.html">Уже есть аккаунт</a>
+      </div>
+      <div id="regError" class="error" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

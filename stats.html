@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Статистика — Финансовый обозреватель</title>
+  <link rel="stylesheet" href="project/assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">Финансовый обозреватель</a>
+    <nav class="nav">
+      <a href="dashboard.html">Дашборд</a>
+      <a href="income.html">Доходы</a>
+      <a href="expenses.html">Расходы</a>
+      <a href="stats.html" class="active">Статистика</a>
+      <a href="settings.html">Настройки</a>
+    </nav>
+    <div class="auth"><span id="userName">Гость</span> <a href="#" id="logoutLink" style="display:none">Выйти</a></div>
+
+    <!-- 🌙 Переключатель темы -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Переключить тему">🌙</button>
+
+    <!-- Меню для мобильной версии -->
+    <button class="burger" aria-label="Меню" onclick="toggleMobileNav()">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="form-page-items">
+      <h2>Период</h2>
+      <label>С
+        <input type="date" id="statsFrom">
+      </label>
+      <label>По
+        <input type="date" id="statsTo">
+      </label>
+      <button class="btn" id="generateStats">Построить</button>
+    </section>
+
+    <section class="charts">
+      <h3>Доходы и расходы по времени</h3>
+      <canvas id="lineCanvas" width="800" height="300"></canvas>
+    </section>
+
+    <section class="charts-trati">
+      <h3 class="trati">Траты по категориям</h3>
+      <canvas id="pieCanvasStats" width="400" height="300"></canvas>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <div id="themeOverlay"></div>
+</body>
+</html>

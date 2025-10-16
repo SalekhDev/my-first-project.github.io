@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Дашборд — Финансовый обозреватель</title>
+  <link rel="stylesheet" href="project/assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">Финансовый обозреватель</a>
+    <nav class="nav">
+      <a href="dashboard.html" class="active">Дашборд</a>
+      <a href="income.html">Доходы</a>
+      <a href="expenses.html">Расходы</a>
+      <a href="stats.html">Статистика</a>
+      <a href="settings.html">Настройки</a>
+    </nav>
+    <div class="auth">
+      <span id="userName">Гость</span>
+      <a href="#" id="logoutLink" style="display:none">Выйти</a>
+    </div>
+    <!-- 🌙 Переключатель темы -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Переключить тему">🌙</button>
+
+    <!-- Меню для мобильной версии -->
+    <button class="burger" aria-label="Меню" onclick="toggleMobileNav()">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="dashboard-cards">
+      <div class="card">
+        <h3>Баланс</h3>
+        <div class="big" id="balance">0 ₽</div>
+      </div>
+      <div class="card">
+        <h3>Доходы за месяц</h3>
+        <div class="big" id="monthIncome">0 ₽</div>
+      </div>
+      <div class="card">
+        <h3>Расходы за месяц</h3>
+        <div class="big" id="monthExpenses">0 ₽</div>
+      </div>
+    </section>
+
+    <section class="recent">
+      <h2>Последние операции</h2>
+      <table id="recentTable" class="table">
+        <thead><tr><th>Дата</th><th>Тип</th><th>Категория</th><th>Сумма</th><th>Описание</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="mini-charts">
+      <h2>Траты по категориям (за месяц)</h2>
+      <canvas id="pieCanvas" width="400" height="300"></canvas>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 Финансовый обозреватель</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <div id="themeOverlay"></div>
+</body>
+</html>

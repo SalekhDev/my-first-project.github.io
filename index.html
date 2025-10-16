@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Финансовый обозреватель — Главная</title>
+  <link rel="stylesheet" href="project/assets/css/style.css">
+</head>
+<body id="body">
+  <header class="topbar">
+    <a class="logo" href="index.html">Финансовый обозреватель</a>
+    <nav class="nav">
+      <a href="dashboard.html">Дашборд</a>
+      <a href="income.html">Доходы</a>
+      <a href="expenses.html">Расходы</a>
+      <a href="stats.html">Статистика</a>
+      <a href="settings.html">Настройки</a>
+    </nav>
+    <div class="auth">
+      <a href="login.html" id="authLink">Войти</a>
+    </div>
+
+    <!-- 🌙 Переключатель темы -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Переключить тему">🌙</button>
+    
+    <!-- Меню для мобильной версии -->
+    <button class="burger" aria-label="Меню" onclick="toggleMobileNav()">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Простой учёт личных финансов</h1>
+      <p>Добавляйте доходы и расходы, анализируйте категории, экспортируйте данные. Работа локально в браузере.</p>
+      <div class="hero-actions">
+        <a class="btn" href="dashboard.html">Начать учёт</a>
+        <a class="btn btn-ghost" href="register.html">Регистрация</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>Простота</h3>
+        <p>Минимум функций — только нужное для учёта бюджета.</p>
+      </article>
+      <article>
+        <h3>Конфиденциальность</h3>
+        <p>Данные хранятся локально в браузере (localStorage).</p>
+      </article>
+      <article>
+        <h3>Аналитика</h3>
+        <p>Круговые диаграммы и графики по времени на странице «Статистика».</p>
+      </article>
+    </section>
+
+    <section class="about">
+      <h2>Как это работает</h2>
+      <ol>
+        <li>Зарегистрируйтесь или войдите.</li>
+        <li>Добавьте категории (Настройки) и операции.</li>
+        <li>Смотрите баланс и отчёты в Дашборде и Статистике.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 Финансовый обозреватель — проект учебный</div>
+    <div><a href="https://github.com/SalekhDev" target="_blank" rel="noreferrer">GitHub</a></div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <div id="themeOverlay"></div>
+
+</body>
+</html>
